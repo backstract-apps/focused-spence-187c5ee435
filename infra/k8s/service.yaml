@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: focused-spence-187c5ee435-srv
+spec:
+  selector:
+    app: focused-spence-187c5ee435
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
